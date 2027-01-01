@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="player-style.css">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+</head>
+<body>
+  <div class="player-app">
+    <header class="player-header">
+      <h1 class="title">A Letter & A Few Songs</h1>
+      <p class="subtitle">(Sabse pehle to yaha neeche tere liye 3 songs hain jo bhi sabse achha lage batana zaroor aur sabse pehle wale se shuruaat karna wo baat alag hai ki lyrics teeno hi songs ke same hain but tone alag alag hai jasie lgaaye hain waise hi sunna!!!!.)</p>
+    </header>
+
+    <main class="players-row">
+      <section class="left-player player-card distinct">
+        <h3 class="player-title">Basic (free)</h3>
+        <div class="cd" id="cd-1" aria-hidden="true">
+          <img src="cd.png" alt="CD artwork" class="cd-img">
+        </div>
+        <div class="controls">
+          <button class="play-btn" data-index="0">▶</button>
+          <button class="back10" data-index="0">⟲ 10s</button>
+          <button class="fwd10" data-index="0">10s ⟳</button>
+          <input type="range" class="seek" data-index="0" value="0" min="0" max="100">
+        </div>
+      </section>
+
+      <div class="separator" aria-hidden="true"></div>
+
+      <section class="right-column">
+        <div class="center-player player-card same-color">
+          <h3 class="player-title">Pro (50$)</h3>
+          <div class="cd" id="cd-2" aria-hidden="true">
+            <img src="cd.png" alt="CD artwork" class="cd-img">
+          </div>
+          <div class="controls">
+            <button class="play-btn" data-index="1">▶</button>
+            <button class="back10" data-index="1">⟲ 10s</button>
+            <button class="fwd10" data-index="1">10s ⟳</button>
+            <input type="range" class="seek" data-index="1" value="0" min="0" max="100">
+          </div>
+        </div>
+
+        <div class="right-player player-card same-color">
+          <h3 class="player-title">Premium (MY FEELINGS)</h3>
+          <div class="cd" id="cd-3" aria-hidden="true">
+            <img src="cd.png" alt="CD artwork" class="cd-img">
+          </div>
+          <div class="controls">
+            <button class="play-btn" data-index="2">▶</button>
+            <button class="back10" data-index="2">⟲ 10s</button>
+            <button class="fwd10" data-index="2">10s ⟳</button>
+            <input type="range" class="seek" data-index="2" value="0" min="0" max="100">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer removed as requested (no back to main button) -->
+
+    <!-- Hidden audio elements (mapped to Basic / Pro / Premium) -->
+    <audio id="audio-0" src="basic.mp3" preload="metadata"></audio>
+    <audio id="audio-1" src="pro.mp3" preload="metadata"></audio>
+    <audio id="audio-2" src="premium.mp3" preload="metadata"></audio>
+
+    <footer class="player-end-msg">
+      <p>Bsss khtm itna sa hi tha iske aage nhi hai ye meri taraf se tujhe ek chota sa tohfa hi samjh le kuch bada to laa nhi paya tere liye main isliye ise hi tohfa samjh ke rakh le agr agli baar paise huye to bhagwan ki kirpa se kuch bada gift hi kya pata le aau, aur ek baar aur sorry, aur ek baar fir se mubarak ho janamdin ki 🥰💞💘😗😘😍👫💓💕💖💝</p>
+    </footer>
+  </div>
+
+  <script src="player-script.js"></script>
+</body>
+</html>
