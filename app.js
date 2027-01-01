@@ -32,6 +32,206 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Hamesha Tere Saath',
       caption: 'Tere bhai ki dua aur pyaar hamesha tere saath hai 👑',
       glow: 'radial-gradient(circle at 50% 42%, rgba(253, 232, 200, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-4.jpg',
+      alt: 'Black and white school classroom hug over desk between Priyanshi and best friend',
+      badge: 'Memory 04 • School Days',
+      title: 'Bench Wali Yaari',
+      caption: 'School desk par baithkar bina wajah ki hasi aur pakki dosti 🤍',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-5.jpg',
+      alt: 'Two school friends resting chins on palms over a classroom desk',
+      badge: 'Memory 05 • School Days',
+      title: 'Classroom Masti',
+      caption: 'Padhai se zyada photo aur gaalon pe haath rakhne wala pose 📸',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-6.jpg',
+      alt: 'Priyanshi and friend smiling leaning together on school desk',
+      badge: 'Memory 06 • School Days',
+      title: 'Double Dose Smile',
+      caption: 'Chhoti si Chutki aur uski bestie wala iconic school pose ✨',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-7.jpg',
+      alt: 'Three school friends in checked uniform with braided hair smiling',
+      badge: 'Memory 07 • Bestie Trio',
+      title: 'Trio Goals',
+      caption: 'Do choti, checked uniform aur saath me teenon ki khilkhilahat 🎀',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-8.jpg',
+      alt: 'Priyanshi and friend showing victory signs in school uniform',
+      badge: 'Memory 08 • Peace & Joy',
+      title: 'Victory Wali Hasi',
+      caption: 'ID card gale me aur chehre par pure din ki befikri ✌️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-9.jpg',
+      alt: 'Festive family selfie in orange saree and yellow kurtas',
+      badge: 'Memory 09 • Ghar Ka Maza',
+      title: 'Peela & Kesariya Rang',
+      caption: 'Ghar ke poore gang ke saath tyohaar aur khushiyon bhari selfie 💛',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(245, 158, 11, 0.22), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-10.jpg',
+      alt: 'Group selfie with family smiling and waving in bright festive clothes',
+      badge: 'Memory 10 • Ghar Ka Maza',
+      title: 'Sabki Laadli',
+      caption: 'Masti bhari posebaazi aur ek hi frame me sabka pyaar 🥰',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(251, 191, 36, 0.2), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-11.jpg',
+      alt: 'Playful festive group selfie with wink and victory signs',
+      badge: 'Memory 11 • Festive Vibe',
+      title: 'Wink & Victory',
+      caption: 'Tyohaar wali chhoti si shaitani aur sabki pyari smile 😉✌️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(243, 200, 146, 0.22), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-12.jpg',
+      alt: 'Priyanshi seated in blue and maroon traditional lehenga in front of floral backdrop',
+      badge: 'Memory 12 • Royal Look',
+      title: 'Desi Grace',
+      caption: 'Neela aur laal lehenga, choodiyan aur woh shaant ada ✨',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(190, 59, 96, 0.24), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-13.jpg',
+      alt: 'Priyanshi looking sideways gracefully on floral event stage in lehenga',
+      badge: 'Memory 13 • Royal Look',
+      title: 'Saj-Dhaj Ke Shaam',
+      caption: 'Phoolon ki sajawat ke beech meri Laado Rani ka graceful look 💐',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(243, 200, 146, 0.22), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-14.jpg',
+      alt: 'Three girls on decorated stage making half-heart hand poses together',
+      badge: 'Memory 14 • Wedding Glam',
+      title: 'Heart Hands Gang',
+      caption: 'Stage par teenon ke heart poses aur pink-royal outfits 💖',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.24), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-15.jpg',
+      alt: 'Silver anklet payal unwrapped next to newspaper piece on stone step',
+      badge: 'Memory 15 • Gift Keepsake',
+      title: 'Chhota Sa Tohfa',
+      caption: 'Akhbaar me lipta hua pyaar aur chandi ki payal — dil se diya gift 🎁',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(203, 213, 225, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-16.jpg',
+      alt: 'Close up of silver payal anklet with blue evil eye bead',
+      badge: 'Memory 16 • Nazar Battu',
+      title: 'Nazar Na Lage',
+      caption: 'Neeli nazar battu wali payal, taaki kisi ki buri nazar na lage 🧿',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(96, 165, 250, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-17.jpg',
+      alt: 'Priyanshi with mehendi hand holding little boy Harshu with kaala tika',
+      badge: 'Memory 17 • Rakhi Morning',
+      title: 'Harshu Aur Chutki',
+      caption: 'Chhote Harshu ke saath mehendi wale haath aur subah ki masti ✌️🌸',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(243, 200, 146, 0.2), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-18.jpg',
+      alt: 'Outdoor morning selfie of two sisters with Harshu dated August 9 2025',
+      badge: 'Memory 18 • Family Frame',
+      title: '9 August Wali Yaad',
+      caption: 'Aangan ki dhoop, tika, aur teenon ki pyaari si yaadgaar selfie ☀️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(250, 204, 21, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-19.jpg',
+      alt: 'Priyanshi seated on rooftop at night in blue saree holding a glowing diya',
+      badge: 'Memory 19 • Night Glow',
+      title: 'Chhat Par Diya',
+      caption: 'Neeli saree aur haath me jalta diya — shant raat ki sabse sundar tasveer 🪔✨',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(251, 146, 60, 0.25), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-20.jpg',
+      alt: 'Monochrome photo of Priyanshi and friend standing in school uniform casting long shadows',
+      badge: 'Memory 20 • Vintage Walk',
+      title: 'Dhoop Aur Saaye',
+      caption: 'School uniform me khadi muskaan aur zameen par bante lambe saaye 🌤️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-21.jpg',
+      alt: 'Black and white candid photo of Priyanshi resting chin on hands beside smiling friend',
+      badge: 'Memory 21 • Candid Duo',
+      title: 'Chhoti Si Shaitani',
+      caption: 'Haath thoodi par aur aankhon me woh masti bhari chamak 🤍',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-22.jpg',
+      alt: 'Close up school selfie with Priyanshi smiling in background',
+      badge: 'Memory 22 • Close Up',
+      title: 'Dil Wali Selfie',
+      caption: 'Ek frame me do best friends aur woh saaf dil wali hasi ❤️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-23.jpg',
+      alt: 'Three school friends standing together near classroom window',
+      badge: 'Memory 23 • School Squad',
+      title: 'Hamesha Saath',
+      caption: 'Khidki ke paas khade hokar li gayi school time ki pyari yaad ✌️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-24.jpg',
+      alt: 'Priyanshi peeking from behind friend making double peace signs',
+      badge: 'Memory 24 • Peekaboo',
+      title: 'Peeche Se Victory',
+      caption: 'Dost ke peeche se victory sign banati Chutki ki shararat 😄',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-25.jpg',
+      alt: 'Three school friends smiling upright showing peace signs together',
+      badge: 'Memory 25 • Trio Victory',
+      title: 'Teenon Ki Masti',
+      caption: 'Choti bandh kar teenon ka ek saath victory pose — full positivity ✌️🖤',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(243, 200, 146, 0.18), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-26.jpg',
+      alt: 'Three school friends laughing together with heart crown filter',
+      badge: 'Memory 26 • Heart Crown',
+      title: 'School Memories',
+      caption: 'Chhote-chhote pal jo aage chalkar zindagi bhar yaad rehte hain ✨',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(244, 143, 177, 0.2), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-27.jpg',
+      alt: 'Classroom bench shot with friend seated and Priyanshi smiling behind',
+      badge: 'Memory 27 • Desk Time',
+      title: 'Bench Par Baatein',
+      caption: 'Khali classroom aur peeche se jhaankti pyari si muskaan 🏫',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(226, 232, 240, 0.16), transparent 60%)'
+    },
+    {
+      src: 'assets/media/photo-28.jpg',
+      alt: 'Wooden heart plaque engraved with Priyaanshi and a red rose resting on it',
+      badge: 'Memory 28 • Finale Keepsake',
+      title: 'Priyaanshi Forever',
+      caption: 'Lakdi ke dil par likha tera naam aur laal gulaab — Happy Birthday Laado Rani 🌹❤️',
+      glow: 'radial-gradient(circle at 50% 42%, rgba(190, 59, 96, 0.26), transparent 60%)'
     }
   ];
 
@@ -692,8 +892,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const card = document.createElement('div');
       card.className = 'deck-card';
       card.dataset.idx = String(idx);
+      const eagerAttr = idx < 4 || idx >= PHOTO_MEMORIES.length - 2 ? 'eager' : 'lazy';
       card.innerHTML = `
-        <img src="${item.src}" alt="${item.alt}" />
+        <img src="${item.src}" alt="${item.alt}" loading="${eagerAttr}" decoding="async" />
         <div class="card-sheen"></div>
         <div class="deck-card-overlay">
           <span class="deck-badge">${item.badge}</span>
@@ -713,16 +914,17 @@ document.addEventListener('DOMContentLoaded', () => {
       deckViewport.appendChild(card);
       deckCards.push(card);
 
-      // Dot Indicator
-      const dot = document.createElement('button');
-      dot.className = 'story-dot';
-      dot.type = 'button';
-      dot.setAttribute('aria-label', `Show memory ${idx + 1}`);
-      dot.addEventListener('click', () => {
+      // Thumbnail Filmstrip Button
+      const thumbBtn = document.createElement('button');
+      thumbBtn.className = 'story-thumb';
+      thumbBtn.type = 'button';
+      thumbBtn.setAttribute('aria-label', `Show memory ${idx + 1}: ${item.title}`);
+      thumbBtn.innerHTML = `<img src="${item.src}" alt="" loading="lazy" decoding="async" />`;
+      thumbBtn.addEventListener('click', () => {
         SFX.photoWhoosh();
         setGalleryIndex(idx);
       });
-      storyDotsEl.appendChild(dot);
+      storyDotsEl.appendChild(thumbBtn);
 
       // Polaroid Wall Card
       const wallCard = document.createElement('button');
@@ -730,7 +932,7 @@ document.addEventListener('DOMContentLoaded', () => {
       wallCard.type = 'button';
       wallCard.innerHTML = `
         <div class="wall-media">
-          <img src="${item.src}" alt="${item.alt}" />
+          <img src="${item.src}" alt="${item.alt}" loading="lazy" decoding="async" />
         </div>
         <p class="deck-badge">${item.badge}</p>
         <h3 class="wall-title">${item.title}</h3>
@@ -801,17 +1003,26 @@ document.addEventListener('DOMContentLoaded', () => {
       const diff = (i - galleryIdx + total) % total;
       if (diff === 0) card.dataset.pos = '0';
       else if (diff === 1) card.dataset.pos = '1';
-      else card.dataset.pos = '2';
+      else if (diff === total - 1) card.dataset.pos = '-1';
+      else if (diff === 2) card.dataset.pos = '2';
+      else if (diff === total - 2) card.dataset.pos = '-2';
+      else card.dataset.pos = 'hidden';
     });
 
     const current = PHOTO_MEMORIES[galleryIdx];
-    storyIndexEl.textContent = `0${galleryIdx + 1} / 0${total}`;
+    storyIndexEl.textContent = `${String(galleryIdx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
     storyTitleEl.textContent = current.title;
     storyCaptionEl.textContent = current.caption;
 
-    Array.from(storyDotsEl.children).forEach((d, i) => {
-      d.classList.toggle('is-active', i === galleryIdx);
+    const thumbs = Array.from(storyDotsEl.children);
+    thumbs.forEach((t, i) => {
+      t.classList.toggle('is-active', i === galleryIdx);
     });
+    const activeThumb = thumbs[galleryIdx];
+    if (activeThumb && storyDotsEl.clientWidth > 0) {
+      const targetLeft = activeThumb.offsetLeft - storyDotsEl.clientWidth / 2 + activeThumb.clientWidth / 2;
+      storyDotsEl.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+    }
 
     if (currentChapter === 'photos') {
       updateAmbientForChapter('photos');
@@ -892,6 +1103,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxPrevBtn = document.getElementById('lightbox-prev-btn');
   const lightboxNextBtn = document.getElementById('lightbox-next-btn');
   const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxIndexEl = document.getElementById('lightbox-index');
   const lightboxTitle = document.getElementById('lightbox-title');
   const lightboxCaption = document.getElementById('lightbox-caption');
   const lightboxFrame = document.getElementById('lightbox-frame');
@@ -912,6 +1124,9 @@ document.addEventListener('DOMContentLoaded', () => {
     lightboxZoomBtn.textContent = '🔍 Zoom In';
     lightboxImg.src = item.src;
     lightboxImg.alt = item.alt;
+    if (lightboxIndexEl) {
+      lightboxIndexEl.textContent = `${String(lightboxIdx + 1).padStart(2, '0')} / ${String(PHOTO_MEMORIES.length).padStart(2, '0')}`;
+    }
     lightboxTitle.textContent = item.title;
     lightboxCaption.textContent = item.caption;
   }
@@ -939,6 +1154,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const zoomed = lightboxFrame.classList.toggle('is-zoomed');
     lightboxZoomBtn.textContent = zoomed ? '🔍 Reset Zoom' : '🔍 Zoom In';
   });
+
+  // Mobile swipe navigation inside Lightbox
+  let lbSwipeX = 0;
+  lightboxFrame.addEventListener('touchstart', (e) => {
+    if (e.touches.length === 1) lbSwipeX = e.touches[0].clientX;
+  }, { passive: true });
+  lightboxFrame.addEventListener('touchend', (e) => {
+    if (!lbSwipeX || e.changedTouches.length === 0) return;
+    const dx = e.changedTouches[0].clientX - lbSwipeX;
+    lbSwipeX = 0;
+    if (dx < -45) lightboxNextBtn.click();
+    else if (dx > 45) lightboxPrevBtn.click();
+  }, { passive: true });
 
   document.addEventListener('keydown', (e) => {
     if (!lightbox.hasAttribute('hidden')) {
